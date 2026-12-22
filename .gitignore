@@ -1,0 +1,27 @@
+# Python and local environments
+.pytest_cache/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Local media, participant records and study exports
+InteractiveVideoStudio
+data/projects/
+data/study/
+ivs_study_trials*.json
+ivs_study_trials*.csv
+ivs_study_events*.csv
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.brf
+*.fdb_latexmk
+*.fls
+*.log
+*.out
